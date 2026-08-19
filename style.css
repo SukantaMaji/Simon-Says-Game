@@ -1,0 +1,40 @@
+body{
+    text-align: center;
+}
+
+.btn{
+    height: 200px;
+    width: 200px;
+    border: 10px solid black;
+    border-radius: 20%;
+    margin: 1.6rem;
+}
+
+.btn-container{
+    display: flex;
+    justify-content: center;
+    background-image: url('https://vsiinternational.in/wp-content/uploads/2018/07/games-for-kids-at-school-1.jpg');
+    width: 1200px;
+    border: 12px solid black;
+    margin: auto;
+}
+
+.red{
+    background-color: red;
+}
+
+.yellow{
+    background-color: yellow;
+}
+
+.green{
+    background-color: green;
+}
+
+.purple{
+    background-color: purple;
+}
+
+.flash{
+    background-color: white;
+}
